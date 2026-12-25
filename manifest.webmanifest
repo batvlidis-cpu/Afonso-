@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "CalTrack — Nutrição diária",
+  "short_name": "CalTrack",
+  "description": "Acompanha as tuas metas diárias de nutrição.",
+  "lang": "pt-PT",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7f2",
+  "theme_color": "#176c4a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
